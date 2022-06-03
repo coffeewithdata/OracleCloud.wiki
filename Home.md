@@ -23,4 +23,27 @@ List of Oracle cloud services :
 
 ## Databases 
 
+* Autonomous  DB
+* MySQL
+* Exadata
+* NoSQL DB
+
+
+
+## Data and AI 
+
+* Big data  - Data Flow for spark 
+* AI services
+* Messaging services 
+
+
+## Governance and Administrative  services 
+
+* Cloud ops - IAM , Cost advisor 
+* Security 
+* Observability : Monitoring, logging, log analytics
+ 
+
+
+
 
