@@ -46,4 +46,14 @@ List of Oracle cloud services :
 
 
 
+## Architecture 
+
+Region : its geo location
+Availability domain ( AD) ; Contain multiple region and  fast network  connectivity  between region . Each AD have 3 fault domain
+Fault Domain :  Its logic data center, each AD can have multiple fault domain
+
+
+
+
+
 
